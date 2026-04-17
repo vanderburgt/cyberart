@@ -2,6 +2,8 @@
 
 Full-screen animated ASCII art in the browser. Each animation has a unique, persistent URL. Hit refresh for a new one.
 
+![demo](demo.gif)
+
 ## Run
 
 ```
