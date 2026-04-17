@@ -39,5 +39,5 @@ app.get('/:slug', (req, res) => {
 app.use(express.static(path.join(__dirname, 'public')));
 
 app.listen(PORT, () => {
-  console.log(`ascii art server running on port ${PORT}`);
+  console.log(`cyberart running on port ${PORT}`);
 });

@@ -1,5 +1,5 @@
 {
-  "name": "ascii",
+  "name": "cyberart",
   "version": "1.0.0",
   "description": "Full-screen animated ASCII art in the browser",
   "main": "server.js",

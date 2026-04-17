@@ -1,4 +1,4 @@
-# ascii
+# cyberart
 
 Full-screen animated ASCII art in the browser. Each animation has a unique, persistent URL. Hit refresh for a new one.
 
@@ -25,8 +25,8 @@ Open `http://localhost:3000`. You'll be redirected to a random animation like `/
 Docker:
 
 ```
-docker build -t ascii .
-docker run -p 3000:3000 ascii
+docker build -t cyberart .
+docker run -p 3000:3000 cyberart
 ```
 
 Set `PORT` env var to change the listen port.
