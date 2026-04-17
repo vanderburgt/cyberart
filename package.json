@@ -1,8 +1,8 @@
 {
   "name": "ascii",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Full-screen animated ASCII art in the browser",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
